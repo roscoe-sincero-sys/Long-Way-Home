@@ -1,0 +1,64 @@
+<!doctype html><html lang="en"><head><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1, viewport-fit=cover"><title>Blackwater | The Long Way Home</title>
+<link rel=preload href=cover.png as=image>
+<style>
+@font-face{font-family:B;src:url(BebasNeue_400Regular.ttf)}@font-face{font-family:I;src:url(Inter_400Regular.ttf)}@font-face{font-family:M;src:url(DMMono_400Regular.ttf)}
+*{box-sizing:border-box}body{margin:0;overflow:hidden;background:#060e15;color:#f5f5ef;font:16px I,sans-serif;user-select:none;--gold:#ffa358;--pad:5.5vw}
+[hidden]{display:none!important}#poster,canvas,#menu,#shade,#overlay,#game{position:fixed;inset:0;width:100%;height:100%;touch-action:none}
+#poster{background:url(cover.png) 57% center/cover;animation:move 26s ease-in-out infinite alternate}
+@keyframes move{to{transform:scale(1.065) translate(-.6%,.45%)}}
+#shade{background:linear-gradient(90deg,#02090ff2 0%,#04101ac9 20%,#06111c68 40%,transparent 69%),linear-gradient(0deg,#030b13e8,transparent 28%,transparent 77%,#06111b8a)}
+header,#tools,footer,.actions,button,.tag,.row{display:flex;align-items:center}
+header,#tools,footer{position:fixed;top:5.7vh;gap:16px}
+header,footer,main{left:var(--pad)}#tools,footer{right:var(--pad)}
+header,.tag,button,.label{font: bold 13px I;letter-spacing:.2em;text-transform:uppercase}
+header{letter-spacing:.27em;font-size:clamp(11px,1vw,16px)}
+header svg{width:60px;color:var(--gold)}
+#tools{gap:11px;z-index:5}button{cursor:pointer;color:inherit;background:transparent;justify-content:center;gap:14px;height:58px;padding:0 24px;border:1px solid #edf6ff65;transition:.2s}
+button:hover,button:focus-visible{background:#f6f7ee22;border-color:white;transform:translateY(-2px)}
+button:active{transform:translateY(1px)}button svg{height:21px;width:21px;fill:currentColor}
+#tools button{padding:0;width:44px;height:44px;background:#04121b66;border-color:#b9d9ee55}
+#tools button:hover{background:#334148}
+.primary{background:var(--gold);border:1px solid #ffc285;color:#101719;padding:0 32px;clip-path:polygon(0 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%)}
+.primary:hover,.primary:focus-visible{background:#ffbd83}
+main{position:absolute;top:50%;transform:translateY(-45%)}
+.tag{color:var(--gold);gap:13px;font:14px M;letter-spacing:.19em}
+.tag:before{content:'';width:42px;height:2px;background:currentColor}
+h1,h2{font:normal min(11.55vw,20vh)/.93 B,Impact,sans-serif;margin:.15em 0 .12em;letter-spacing:.004em}
+h1{background:linear-gradient(175deg,#fff 30%,#b7c2c5);background-clip:text;color:transparent;filter:drop-shadow(0 3px 14px #0006)}
+main p{margin:0 0 4.8vh;line-height:1.65;color:#e2e7e9;font-size:clamp(16px,1.27vw,23px);text-shadow:0 2px 6px black}
+.actions{gap:16px}.actions button:not(.primary){background:#06131da8}.actions button:hover:not(.primary){background:#23333c}
+footer{top:auto;bottom:5.5vh;justify-content:space-between;font:12px M;letter-spacing:.12em;text-transform:uppercase;color:#bbc7cc}footer span{display:flex;align-items:center;gap:12px}footer i{height:7px;width:7px;background:var(--gold);border-radius:50%;box-shadow:0 0 12px #ff993d}
+#overlay{background:linear-gradient(90deg,#020b13fb,#08131fe8 48%,#0a152160);display:flex;align-items:center;padding:6vh var(--pad);overflow:auto;touch-action:pan-y;z-index:3}
+article{width:min(565px,100%);margin:auto 0}h2{font-size:clamp(50px,6vw,96px);margin:.32em 0 .25em}
+article p{font:clamp(16px,1.18vw,21px)/1.62 I;color:#d9e3ea}b{color:var(--gold)}
+.row{border-top:1px solid #accfde36;padding:15px 0;gap:15px}.row strong{color:var(--gold);font:15px M;width:38%;flex:none}
+article .actions{margin-top:32px}
+#game{pointer-events:none;text-shadow:0 1px 5px #000}#task{position:absolute;top:5.7%;left:4%}
+#goal{font:clamp(24px,2.6vw,45px) B;letter-spacing:.035em;margin:6px 0}
+.label{font:13px M;color:#ffb477;letter-spacing:.14em}
+.track{height:4px;background:#abc4d455;width:min(305px,45vw);margin:10px 0}.track div{height:100%;background:var(--gold)}
+#readout{position:absolute;left:4%;bottom:6%;font:16px M;letter-spacing:.08em}
+#readout div{font:clamp(28px,3vw,50px) B;letter-spacing:.12em}
+#clock{position:absolute;right:4%;bottom:6%;font:clamp(32px,3.7vw,62px) B;text-align:right}
+#message{position:absolute;left:50%;transform:translateX(-50%);text-align:center;bottom:6%;width:min(52%,650px);font-size:clamp(14px,1.2vw,22px);line-height:1.6}
+#message span{background:#06111dd6;box-shadow:6px 0 #06111dd6,-6px 0 #06111dd6;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+#send{position:absolute;bottom:15%;right:4%;pointer-events:auto;touch-action:none}
+@media(max-width:760px){.actions{gap:10px}button,.primary{height:48px;padding:0 15px;font-size:11px;letter-spacing:.12em;gap:8px}header{gap:9px;letter-spacing:.13em}header svg{width:38px}#tools{gap:6px}#tools button{width:36px;height:36px}footer{font-size:10px;letter-spacing:.04em}.tag,.label{font-size:11px}#message{bottom:16%;width:88%}#send{bottom:26%}#readout{font-size:12px}#goal{font-size:21px}article{padding-top:55px;padding-bottom:24px}}
+@media(max-aspect-ratio:1/1){#poster{background-position:75% 0;background-size:auto 63%;background-repeat:no-repeat}#shade{background:linear-gradient(#020c17b3,transparent 20%,#04111b11 38%,#04101ae6 57%,#04101a 64%)}main{top:auto;bottom:14%;transform:none}h1{font-size:21vw}main p{font-size:15px;margin-bottom:3vh}footer{flex-direction:column;align-items:start;gap:6px}header,#tools{top:3%}#task{top:4%}footer span:last-child{display:none}}
+@media(max-height:540px){main{transform:translateY(-42%)}main p{margin-bottom:3vh;font-size:14px}h1{font-size:17vh}footer{display:none}#overlay{padding:12px 6vw}article{padding:36px 0}#message{bottom:4%;width:53%;font-size:13px}#send{bottom:20%}.tag{font-size:11px}button,.primary{height:42px}#tools button{height:34px;width:34px}#goal{font-size:21px}#readout div{font-size:25px}}
+#overlay.sage{background:linear-gradient(90deg,#020912f5,#04101ce0 31%,transparent 72%),url(sage.png) 80% center/cover}
+@media(max-aspect-ratio:1/1){#overlay.sage{background:linear-gradient(0deg,#030d18 48%,#030d18ba 69%,transparent 86%),url(sage.png) 85% top/auto 45% no-repeat,#030d18}#overlay.sage article{margin-top:24vh}}
+</style></head><body>
+<div id=poster></div><div id=shade></div><canvas id=world></canvas>
+<section id=menu>
+<header><svg viewBox="0 0 72 38" fill="currentColor"><path d="M0 5h29l4 5H5zm8 8h18l4 5H13zm8 8h10l5 5H21zM72 5H43l-4 5h28zm-8 8H46l-4 5h17zm-8 8H46l-5 5h10zM36 0l5 16 16 10-1 2-17-5-1 9 6 4v2l-8-2-8 2v-2l6-4-1-9-17 5-1-2 16-10z"/></svg>THE LONG WAY HOME</header>
+<main><div class=tag>Chapter X &nbsp;/&nbsp; The Old Pilot</div><h1>Blackwater</h1>
+<p>One unmarked plane. One chance to follow.<br>Follow it south. Get the tail number.</p>
+<div class=actions><button class=primary onclick="brief()"><svg viewBox="0 0 24 24"><path d="M5 3v18l15-9z"/></svg>Begin flight</button><button onclick="guide()"><svg viewBox="0 0 24 24" fill=none><path fill=none stroke=currentColor stroke-width=1.6 d="M2 5h20v14H2zM5 9h2m2 0h2m2 0h2m2 0h2M5 12h2m2 0h2m2 0h2m2 0h2M8 15h8"/></svg>Controls</button></div></main>
+<footer><span><i></i>Clarence Strait &nbsp; / &nbsp; Southeast Alaska</span><span>Based on the novel by Roscoe Sincero</span></footer>
+</section>
+<section id=game hidden><div id=task><div class=label id=phase></div><div id=goal></div><div class=track><div id=progress></div></div></div>
+<div id=readout><span class=label>Tail number</span><div id=code></div></div><div id=clock></div><div id=message></div><button class=primary id=send hidden>Hold · Radio</button></section>
+<div id=overlay hidden><article id=paper></article></div>
+<div id=tools><button id=audio aria-label="Enable sound" onclick="sound()"></button><button id=screen aria-label="Full screen" onclick="expand()"><svg viewBox="0 0 24 24"><path fill=none stroke=currentColor stroke-width=1.8 d="M9 4H4v5m11-5h5v5M4 15v5h5m6 0h5v-5"/></svg></button><button id=pause hidden aria-label=Pause onclick="pauseGame()"><svg viewBox="0 0 24 24"><path d="M6 4h4v16H6zm8 0h4v16h-4z"/></svg></button></div>
+<script src=flight.js></script></body></html>

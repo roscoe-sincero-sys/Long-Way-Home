@@ -1,0 +1,62 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Four Hundred and Two · The Long Way Home</title>
+<link rel="preload" href="title.png" as="image"><link rel="preload" href="CormorantGaramond_400Regular.ttf" as="font" crossorigin>
+<style>
+@font-face{font-family:C;src:url(CormorantGaramond_400Regular.ttf)}
+@font-face{font-family:C;src:url(CormorantGaramond_400Regular_Italic.ttf);font-style:italic}
+@font-face{font-family:I;src:url(Inter_400Regular.ttf)}
+:root{--paper:#faf3db;--gold:#e7c583;--dim:#c4c7b8;--edge:clamp(26px,6.6vw,150px);--line:#e9d09955;color:var(--paper);background:#08120e;font:16px I,Arial,sans-serif}
+*{box-sizing:border-box}body{margin:0}button{font:inherit;color:inherit;cursor:pointer;background:none;border:0;padding:0;transition:background .3s,color .3s,border-color .3s}button:focus-visible{outline:2px solid var(--gold);outline-offset:4px}button:hover{color:var(--gold)}[hidden]{display:none!important}svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.45;stroke-linecap:round;stroke-linejoin:round;vertical-align:middle}
+#art,#shade,#dust{position:fixed;inset:0;pointer-events:none;overflow:hidden;width:100%;height:100%}
+#art:before{content:'';display:block;position:absolute;top:50%;left:50%;width:max(101vw,179vh);height:max(101vh,56.85vw);transform:translate(-50%,-50%);background:url(scenes.png) 0 0/200% 200% no-repeat}
+#art[data-scene="title"]:before{background:url(title.png) center/cover}
+#art[data-scene="desk"]:before{background-position:0 100%}
+#art[data-scene="ravin"]:before{background-position:100% 0}
+#art[data-scene="table"]:before{background-position:100% 100%}
+#shade{background:linear-gradient(90deg,#04100aea,rgba(5,16,12,.73) 22%,#06110c28 54%,transparent 78%),linear-gradient(0deg,#030b09c9,transparent 26%,transparent 80%,#050e0b70)}
+body.play #shade{background:linear-gradient(90deg,#04100efa 1%,#061410ef 23%,#071411ba 44%,#08171108 76%),linear-gradient(0deg,#04110da6,transparent 45%,#02110b85)}
+header,.tools,.row,footer,.mini,.choice,.primary,.brand,.meters,.tabs{display:flex;align-items:center}
+header{position:absolute;top:5.2vh;left:var(--edge);right:5vw;justify-content:space-between;z-index:3;pointer-events:none}
+header button{pointer-events:auto}.brand{gap:17px}.brand svg{height:35px;width:35px;color:var(--gold)}
+.tools{gap:12px}.tools button{height:42px;width:42px;border:1px solid #eddaa760;border-radius:50%;background:#04100d60;display:grid;place-items:center}.tools button:hover{background:#0b1b16d6;border-color:var(--gold)}.tools svg{width:19px}
+.small,.primary,.mini,.brand,footer,.label,.meters,.tabs{font:normal clamp(11px,.88vw,15px)/1.4 I;text-transform:uppercase;letter-spacing:.19em}
+.brand{font-size:clamp(11px,.93vw,17px);letter-spacing:.25em}
+#main{position:relative;display:flex;align-items:center;min-height:100svh;padding:calc(6vh + 65px) var(--edge) 8vh}
+#content{width:min(610px,51vw);animation:in .65s ease both}
+@keyframes in{from{opacity:0;transform:translateY(9px)}to{opacity:1;transform:none}}
+.menu #content{width:fit-content;text-align:center;padding-top:1.7vh}
+h1,h2,h3,p,blockquote{margin:0;font-weight:400}h1{font:normal clamp(64px,min(8.3vw,14vh),190px)/.91 C,serif;letter-spacing:-.053em;text-shadow:0 3px 30px #040c0a99}
+h1 em{font-size:.82em;color:var(--gold);letter-spacing:-.06em}h1 span{display:block;padding-right:.12em}
+.orn{display:flex;align-items:center;justify-content:center;gap:18px;margin:3.6vh 0 5.2vh;color:var(--gold)}.orn:before,.orn:after{content:'';height:1px;width:25%;background:linear-gradient(90deg,transparent,#d7b46cbd)}.orn:after{transform:rotate(180deg)}.orn svg{height:36px;width:94px;stroke-width:1.3}
+.primary{justify-content:center;gap:18px;min-height:55px;padding:16px 30px;background:linear-gradient(115deg,#e3bc77,#f0d69d 53%,#dcba7e);box-shadow:inset 0 0 0 3px #efd292,inset 0 0 0 4px #634a2a57,0 6px 26px #0004;color:#112018;font-weight:bold;letter-spacing:.18em;font-size:13px}
+.primary:hover{color:#061009;filter:brightness(1.13)}.primary svg{width:19px;height:19px}.menu .primary{min-width:clamp(256px,21vw,370px);margin:auto;min-height:clamp(57px,7vh,76px)}.mini{gap:11px;color:var(--paper);min-height:44px;letter-spacing:.15em}.mini svg{color:var(--gold);width:18px}.menu .mini{margin:1.5vh auto 0}.menu .row{justify-content:center;gap:24px}
+footer{position:absolute;bottom:5vh;left:var(--edge);right:5vw;justify-content:space-between;font-size:11px;letter-spacing:.17em;color:#dfdfcc}footer b{font-weight:400;color:var(--gold)}.row{gap:20px;flex-wrap:wrap}
+.label,.small{color:var(--gold)}.label{display:flex;align-items:center;gap:15px;margin-bottom:14px}.label:before{content:'';width:31px;height:1px;background:currentColor}
+h2{font:normal clamp(46px,min(5vw,8.4vh),86px)/1.02 C,serif;letter-spacing:-.04em;margin-bottom:18px}h3{font:normal 30px/1.12 C,serif;margin:18px 0 6px}
+p{font:normal clamp(16px,1.18vw,21px)/1.6 I,sans-serif;color:#e1e3d9;margin:12px 0}b{color:var(--gold);font-weight:normal}blockquote{font:normal clamp(27px,min(2.55vw,4.6vh),48px)/1.18 C,serif;margin:18px 0 26px;text-wrap:pretty}
+blockquote i{color:var(--gold)}.buttons{margin-top:25px}
+.choice{gap:18px;text-align:left;width:100%;padding:15px 13px;border-top:1px solid var(--line);background:linear-gradient(90deg,#0a1814bb,transparent);font:normal clamp(21px,1.63vw,30px)/1.18 C,serif}
+.choice:last-child{border-bottom:1px solid var(--line)}.choice:hover,.choice:focus-visible{background:linear-gradient(90deg,#c8ab622b,#09160dcc);border-color:var(--gold)}
+.choice svg{flex:none;color:var(--gold);width:25px;height:25px}.choice span{flex:1}.choice small{display:block;font:normal 13px/1.4 I,sans-serif;color:#c6cdbf;margin-top:5px}
+.choice.done{opacity:.6;cursor:default}.num{font:13px I;letter-spacing:.12em;color:var(--gold)}
+.meters{font-size:11px;gap:22px;margin:17px 0;color:#e0d7bc;letter-spacing:.12em}.meter{display:flex;align-items:center;gap:6px}.pip{display:inline-block;width:9px;height:9px;border:1px solid var(--gold);transform:rotate(45deg)}.pip.on{background:var(--gold)}.meter .pip:first-child{margin-left:6px}
+.hint{font:italic clamp(21px,1.7vw,30px)/1.22 C;color:#efdbb6}.note{font-size:14px;color:#c3ccbf;line-height:1.5}.aside{padding:0 0 0 18px;border-left:1px solid var(--gold);margin:19px 0}
+dialog{width:min(640px,95vw);max-height:90svh;overflow:auto;color:inherit;background:linear-gradient(145deg,#152820,#07140f);border:1px solid #b5935d99;padding:clamp(24px,4vw,54px);box-shadow:0 25px 90px #000a}dialog::backdrop{background:#020905be;backdrop-filter:blur(8px)}dialog h2{font-size:48px;margin-top:10px}dialog p{font-size:16px}dialog .row{margin-top:24px}dialog .close{position:absolute;right:18px;top:16px;width:34px;height:34px}.log{border-top:1px solid var(--line);padding-top:18px;margin-top:22px}.log p{font-size:15px}.log .hint{font-size:22px}.tabs{gap:18px;margin:24px 0 16px}.tabs button{padding:6px 0;border-bottom:1px solid var(--gold)}
+@media(max-width:1050px){#content{width:min(65vw,560px)}body.play #shade{background:linear-gradient(90deg,#04100efa 1%,#061410df 46%,#07141113 90%)}}
+@media(max-aspect-ratio:1/1){
+:root{--edge:6vw}header{top:3vh;right:var(--edge)}.brand{font-size:10px;gap:9px;letter-spacing:.16em}.brand svg{width:27px}.tools{gap:7px}.tools button{width:34px;height:34px}.tools svg{width:16px}
+#art:before{height:max(65vh,57vw);width:max(115vh,101vw);top:0;left:0;transform:translateX(-38%) translateX(19vw)}#art[data-scene=title]:before,#art[data-scene=ravin]:before{transform:translateX(-74%) translateX(54vw)}
+#shade,body.play #shade{background:linear-gradient(#030b099c,transparent 20%,#05110e77 34%,#06120ff2 54%,#06120f 64%)}
+#main{padding-top:29svh;padding-bottom:45px;align-items:end}body.play #main{background:linear-gradient(transparent 18vh,#03100bea 39vh,#06120f 68vh)}
+#content,.menu #content{width:100%}.menu #main{padding-bottom:12vh}h1{font-size:min(15.4vw,10.5vh)}.orn{margin:2.3vh 0 3.2vh}.orn svg{width:74px;height:28px}
+footer{bottom:3vh;justify-content:center;font-size:9px;letter-spacing:.12em}footer span:last-child,#expand{display:none}h2{font-size:44px}.choice{padding:13px 6px;gap:12px}.choice small{font-size:12px}.meters{gap:15px;font-size:10px;letter-spacing:.04em}.row{gap:12px}.mini{font-size:11px}.primary{padding:14px 20px}
+}
+@media(max-height:580px) and (orientation:landscape){header{top:14px}#main{padding-top:80px;padding-bottom:24px}.menu #main{padding-top:62px}footer{display:none}h1{font-size:13.5vh}.orn{margin:10px 0}.menu .primary{min-height:43px;padding:12px}.menu .mini{margin-top:3px}.tools button{height:34px;width:34px}}
+@media(prefers-reduced-motion:reduce){#content{animation:none}#dust{display:none}}
+</style></head>
+<body class=menu>
+<div id=art data-scene=title></div><div id=shade></div><canvas id=dust></canvas>
+<header><button class=brand id=brand aria-label="Game menu"><svg viewBox="0 0 40 40"><path d="M7 5L9 34M15 4l1 31M24 6l-1 29M32 4l-2 29M3 31L37 8" stroke-width="2.1"/></svg>The Long Way Home</button><div class=tools>
+<button id=book aria-label="Journal" title="Journal (J)" hidden></button><button id=sound aria-label="Sound"></button><button id=expand title="Full screen" aria-label="Full screen"></button><button id=menuBtn title="Menu" aria-label="Menu" hidden></button></div></header>
+<main id=main></main><footer id=foot><span>Based on the novel by <b>Roscoe Sincero</b></span><span>Halcyon Key &nbsp; · &nbsp; Florida Straits</span></footer>
+<dialog id=modal></dialog>
+<script src=story.js></script><script src=game.js></script></body></html>

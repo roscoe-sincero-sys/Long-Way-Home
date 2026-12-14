@@ -1,0 +1,130 @@
+// Portal catalog: the novel's contents and the browser games.
+// Add a game: put its folder next to index.html and add an entry to LWH_GAMES.
+// Audiobook parts are generated into audiobooks.js by tools/build_portal.py.
+
+window.LWH_BOOK = {
+  title: "The Long Way Home",
+  author: "Roscoe Sincero",
+  premise: "Set in an alternate United States where the smallpox never came, six in ten Americans are Native and the federation joins thirty-one states with thirty-four Nation-States. In most other ways it is an ordinary country, with billionaires and broken promises and families that come apart over who inherits what. This is the story of one of those families.",
+  pdf: "The_Long_Way_Home.pdf",
+  chapters: [
+    ["Prologue", "The World As It Is"],
+    ["1", "The Kidney"],
+    ["2", "The Debt Comes Due"],
+    ["3", "The Jacket on the Chair"],
+    ["4", "The Endorsement"],
+    ["5", "The Woman From the Field"],
+    ["6", "The Forest Years"],
+    ["7", "The Mineral Beneath the Mountain"],
+    ["8", "The Man With Ten Faces"],
+    ["9", "The Voice on the Radio"],
+    ["10", "The Old Pilot"],
+    ["11", "The Elder in the North"],
+    ["12", "The Brothers Grey Cloud"],
+    ["13", "The Agent"],
+    ["14", "The Swimmer"],
+    ["15", "The Board"],
+    ["16", "The Brother Who Left"],
+    ["17", "The Bridge of Boats"],
+    ["18", "The Seawall"],
+    ["19", "Four Hundred and Two"],
+    ["20", "The Lawn"],
+    ["21", "The First Night Home"],
+    ["22", "The Fire"],
+    ["23", "Twenty Days"],
+    ["24", "The Lights"],
+    ["25", "The Report"],
+    ["26", "The Poet's Ranch"],
+    ["27", "The Settlement"],
+    ["28", "The Question He Wouldn't Answer"],
+    ["29", "The Birthday"],
+    ["30", "One for the Crows"],
+    ["31", "The Council Fire"],
+    ["32", "The Song at the Rally"],
+    ["33", "The Second Fire"],
+    ["34", "Okmulgee"],
+    ["35", "The Field"],
+    ["Epilogue", "Succession"]
+  ]
+};
+
+window.LWH_GAMES = [
+  {
+    id: "blackwater",
+    title: "Blackwater",
+    href: "Blackwater/index.html",
+    chapter: "10",
+    place: "Clarence Strait, Southeast Alaska",
+    genre: "Flight",
+    image: "portal/img/blackwater.jpg",
+    logline: "One unmarked plane. One chance to follow.",
+    blurb: "Fly Walter Jack's floatplane south through the storm, keep the unlit plane in sight and read its tail number to the tower.",
+    controls: "WASD, arrow keys or drag to fly. Hold Space to transmit.",
+    minutes: "10 to 15 min"
+  },
+  {
+    id: "corkboard",
+    title: "The Corkboard",
+    href: "The_Corkboard/index.html",
+    chapter: "13",
+    place: "Anchorage, AK / Rapid City, SD",
+    genre: "Investigation",
+    image: "portal/img/corkboard.jpg",
+    logline: "A missing botanist. A dying radio signal. Twelve islands.",
+    blurb: "Work two desks as Special Agent Elena Thomas and Sam Grey Cloud. Clean up the tower tape, compare handwriting, and pin down which island holds Sage Harjo.",
+    controls: "Mouse or touch. B opens the evidence board.",
+    minutes: "30 to 45 min"
+  },
+  {
+    id: "swimmer",
+    title: "The Swimmer",
+    href: "The_Swimmer/index.html",
+    chapter: "14",
+    place: "Florida Straits",
+    genre: "Arcade",
+    image: null,
+    logline: "Four miles of black water to Halcyon Key.",
+    blurb: "Hank Kingbird swims the last stretch to the island with the drive in a dry bag. Dive under jellyfish and searchlights, and come up for air when you can.",
+    controls: "Hold Space, Down or the screen to dive. Release to rise.",
+    minutes: "5 min a run"
+  },
+  {
+    id: "rack",
+    title: "Rack by Rack",
+    href: "Rack_by_Rack/index.html",
+    chapter: "18",
+    place: "Rapid City, South Dakota",
+    genre: "Typing",
+    image: "portal/img/rack-by-rack.jpg",
+    logline: "Jett is wiping the servers. You're the last one in.",
+    blurb: "As Danny Iron Shell, race Jett's wipe through Decagon's server aisle. Type fast enough to get twelve years of emails and payments out to forty journalists.",
+    controls: "Keyboard. Type either word. Gold words buy time.",
+    minutes: "5 min a run"
+  },
+  {
+    id: "four-hundred-and-two",
+    title: "Four Hundred and Two",
+    href: "Four_Hundred_and_Two/index.html",
+    chapter: "19",
+    place: "Halcyon Key, Florida Straits",
+    genre: "Narrative",
+    image: "portal/img/four-hundred-and-two.jpg",
+    logline: "Every evening at seven, he asks the same question.",
+    blurb: "Play Sage Harjo through nine days of a 402-night captivity. Choose your routines by daylight. In the evening, answer Ravin Sixkiller however you like. “No” is always free.",
+    controls: "Click, tap or number keys. J opens the journal.",
+    minutes: "45 to 60 min"
+  },
+  {
+    id: "halcyon-siege",
+    title: "Halcyon Siege",
+    href: "Halcyon_Siege/index.html",
+    chapter: null,
+    place: "Decagon's ten divisions",
+    genre: "Puzzle",
+    image: "portal/img/halcyon-siege.jpg",
+    logline: "Bring down all ten divisions with an Osage bow.",
+    blurb: "A 3D physics campaign drawn from the whole novel. Choose allies such as Danny, Calvin and the Opinion, aim the bow at Decagon's structures, and leave the protected sites standing.",
+    controls: "Drag to orbit, pull the bow and release. Desktop recommended.",
+    minutes: "Campaign"
+  }
+];
