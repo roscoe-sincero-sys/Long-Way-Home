@@ -139,5 +139,18 @@ window.LWH_GAMES = [
     blurb: "A one-on-one arcade fighter. Pick Luke, Hank, Calvin, Elena or Sage and take on Marcus Lightfoot, Jett Sixkiller and Brecker across six settings from the novel, from the Wrangell cabin to the seawall.",
     controls: "Keyboard recommended. WASD moves, J punches, K kicks.",
     minutes: "15 to 20 min"
+  },
+  {
+    id: "legacy",
+    title: "Legacy",
+    href: "Legacy/index.html",
+    chapter: null,
+    place: "Across the federation, 2009 to 2058",
+    genre: "Board game",
+    image: "portal/img/legacy.jpg",
+    logline: "Twelve chapters. One family. Every choice is kept.",
+    blurb: "A cooperative campaign on a 3D tabletop map, from the kidney in 2009 to the 2058 reading. One to four players share one device, gather Leads, file them at the Desks and play 108 scene cards. The campaign saves as you go.",
+    controls: "Desktop browser. 1 to 4 players, pass and play.",
+    minutes: "Multi-session campaign"
   }
 ];

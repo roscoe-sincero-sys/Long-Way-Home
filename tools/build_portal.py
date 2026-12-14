@@ -35,6 +35,7 @@ IMAGES = {
     "Halcyon_Siege/fjord.png": ("halcyon-siege.jpg", 1000),
     "Rack_by_Rack/danny.png": ("rack-by-rack.jpg", 1000),
     "Last_Stand/cpu.png": ("last-stand.jpg", 1000),
+    "Legacy/map.png": ("legacy.jpg", 1000),
 }
 
 FONTS = [

@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>The Long Way Home · Legacy</title>
+    <link rel="stylesheet" href="table.css" />
+  </head>
+  <body>
+    <header>
+      <div class="brand">
+        <svg viewBox="0 0 64 64" fill="none" stroke="currentColor">
+          <circle cx="32" cy="32" r="23" />
+          <circle cx="32" cy="32" r="20" />
+          <path d="M14 14L50 50M14 50L50 14M32 1L38 26L63 32L38 38L32 63L26 38L1 32L26 26Z" />
+          <path
+            fill="currentColor"
+            d="M32 1L32 32L38 26ZM1 32H32L26 26ZM32 63V32L26 38ZM63 32H32L38 38Z"
+          />
+        </svg>
+        <div>The Long Way Home<small>Legacy campaign</small></div>
+      </div>
+      <nav id="nav"></nav>
+    </header>
+    <main>
+      <div id="desk">
+        <canvas id="wood"></canvas>
+        <div id="deskTop">
+          <button id="date" onclick="calendar()"></button>
+          <div id="trail"></div>
+        </div>
+        <div id="space">
+          <div id="board"><canvas width="1536" height="1024" id="surface"></canvas></div>
+          <canvas
+            id="pieces"
+            aria-label="Interactive relief map. Drag to orbit, scroll to zoom, or tap a hub."
+          ></canvas>
+          <div id="zoom"></div>
+        </div>
+        <div id="props">
+          <button class="cork" onclick="archive()"><b>Decagon</b></button>
+          <button class="letters" onclick="dossiers()"><b>Dossiers</b><span></span></button>
+          <button class="deck" onclick="deckView()"><span>✧</span>Story deck</button>
+          <button class="sleeve" onclick="memory()"><b>Remembered</b></button>
+        </div>
+        <div id="notice"></div>
+      </div>
+      <aside id="rail"></aside>
+    </main>
+    <div id="shade" hidden></div>
+    <div id="fx"></div>
+    <script src="chapters.js"></script>
+    <script src="map.js"></script>
+    <script src="game.js"></script>
+  </body>
+</html>
