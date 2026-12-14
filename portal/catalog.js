@@ -126,5 +126,18 @@ window.LWH_GAMES = [
     blurb: "A 3D physics campaign drawn from the whole novel. Choose allies such as Danny, Calvin and the Opinion, aim the bow at Decagon's structures, and leave the protected sites standing.",
     controls: "Drag to orbit, pull the bow and release. Desktop recommended.",
     minutes: "Campaign"
+  },
+  {
+    id: "last-stand",
+    title: "Last Stand",
+    href: "Last_Stand/index.html",
+    chapter: null,
+    place: "Wrangell Island to the seawall",
+    genre: "Fighting",
+    image: "portal/img/last-stand.jpg",
+    logline: "Win two rounds. Then answer the question.",
+    blurb: "A one-on-one arcade fighter. Pick Luke, Hank, Calvin, Elena or Sage and take on Marcus Lightfoot, Jett Sixkiller and Brecker across six settings from the novel, from the Wrangell cabin to the seawall.",
+    controls: "Keyboard recommended. WASD moves, J punches, K kicks.",
+    minutes: "15 to 20 min"
   }
 ];

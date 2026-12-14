@@ -1,6 +1,6 @@
 # The Long Way Home portal
 
-A static web portal for Roscoe Sincero's novel *The Long Way Home*. It has an audiobook player with a synced transcript and launches the six browser games.
+A static web portal for Roscoe Sincero's novel *The Long Way Home*. It has an audiobook player with a synced transcript and launches the browser games.
 
 Open `index.html` in a browser, or serve the folder:
 

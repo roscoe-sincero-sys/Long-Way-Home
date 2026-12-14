@@ -100,7 +100,9 @@
     const ol = $("#chapters"); ol.innerHTML = "";
     part.chapters.forEach((c, i) => {
       const li = el("li");
-      li.innerHTML = `<button><span class="n">${i ? i : "P"}</span><span class="t"><small>${esc(c.label)}</small>${esc(c.title)}</span><span class="d">${fmt(chapterEnd(i) - c.start)}</span><span></span><span class="bar"><i></i></span></button>`;
+      const bc = BOOK.chapters.find(b => b[1].toLowerCase() === c.title.toLowerCase() && (c.label === "Prologue") === (b[0] === "Prologue"));
+      const num = c.label === "Prologue" ? "P" : c.label === "Epilogue" ? "E" : bc ? bc[0] : i + 1;
+      li.innerHTML = `<button><span class="n">${num}</span><span class="t"><small>${esc(c.label)}</small>${esc(c.title)}</span><span class="d">${fmt(chapterEnd(i) - c.start)}</span><span></span><span class="bar"><i></i></span></button>`;
       li.firstChild.onclick = () => { seek(c.start); play(); };
       ol.append(li);
     });
@@ -383,6 +385,7 @@
 
   // ---------- about ----------
   $("#premise").textContent = BOOK.premise;
+  $("#gameCount").textContent = (NUM[GAMES.length] || GAMES.length);
   $("#pdf").href = BOOK.pdf;
   const totalAudio = PARTS.reduce((s, p) => s + p.duration, 0);
   $("#facts").innerHTML = [
