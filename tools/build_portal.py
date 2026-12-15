@@ -27,25 +27,25 @@ TIME_RE = re.compile(r"(?:(\d+):)?(\d{2}):(\d{2})\.(\d{3})")
 
 # Source artwork -> portal/img name, longest side in pixels.
 IMAGES = {
-    "Blackwater/cover.png": ("blackwater.jpg", 1000),
-    "Blackwater/sky.png": ("hero.jpg", 1920),
-    "The_Corkboard/cover.png": ("corkboard.jpg", 1000),
-    "The_Corkboard/desk.png": ("listen.jpg", 1600),
-    "Four_Hundred_and_Two/title.png": ("four-hundred-and-two.jpg", 1000),
-    "Halcyon_Siege/fjord.png": ("halcyon-siege.jpg", 1000),
-    "Rack_by_Rack/danny.png": ("rack-by-rack.jpg", 1000),
-    "Last_Stand/cpu.png": ("last-stand.jpg", 1000),
-    "Legacy/map.png": ("legacy.jpg", 1000),
+    "games/Blackwater/cover.png": ("blackwater.jpg", 1000),
+    "games/Blackwater/sky.png": ("hero.jpg", 1920),
+    "games/The_Corkboard/cover.png": ("corkboard.jpg", 1000),
+    "games/The_Corkboard/desk.png": ("listen.jpg", 1600),
+    "games/Four_Hundred_and_Two/title.png": ("four-hundred-and-two.jpg", 1000),
+    "games/Halcyon_Siege/fjord.png": ("halcyon-siege.jpg", 1000),
+    "games/Rack_by_Rack/danny.png": ("rack-by-rack.jpg", 1000),
+    "games/Last_Stand/cpu.png": ("last-stand.jpg", 1000),
+    "games/Legacy/map.png": ("legacy.jpg", 1000),
 }
 
 FONTS = [
-    "Four_Hundred_and_Two/CormorantGaramond_400Regular.ttf",
-    "Four_Hundred_and_Two/CormorantGaramond_400Regular_Italic.ttf",
-    "Four_Hundred_and_Two/cormorant-garamond-license.txt",
-    "Four_Hundred_and_Two/Inter_400Regular.ttf",
-    "Four_Hundred_and_Two/inter-license.txt",
-    "Blackwater/DMMono_400Regular.ttf",
-    "Blackwater/dm-mono-license.txt",
+    "games/Four_Hundred_and_Two/CormorantGaramond_400Regular.ttf",
+    "games/Four_Hundred_and_Two/CormorantGaramond_400Regular_Italic.ttf",
+    "games/Four_Hundred_and_Two/cormorant-garamond-license.txt",
+    "games/Four_Hundred_and_Two/Inter_400Regular.ttf",
+    "games/Four_Hundred_and_Two/inter-license.txt",
+    "games/Blackwater/DMMono_400Regular.ttf",
+    "games/Blackwater/dm-mono-license.txt",
 ]
 
 

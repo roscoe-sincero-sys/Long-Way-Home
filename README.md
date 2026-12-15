@@ -22,10 +22,11 @@ There's no build step to run the portal, and it works straight from disk.
 |---|---|
 | `index.html` | Page markup |
 | `portal/portal.css`, `portal/portal.js` | Styling and behaviour |
-| `portal/catalog.js` | Book contents and the list of games. Edit this file to add a game |
+| `portal/catalog.js` | Book contents and the list of games. Edit this file to add a game (put its folder in `games/`) |
 | `portal/audiobooks.js` | Generated audiobook data (cues and chapters) |
 | `portal/img`, `portal/fonts` | Web-sized artwork and fonts, copied from the game folders |
 | `tools/build_portal.py` | Regenerates `audiobooks.js`, the images and the fonts |
+| `games/` | One folder per game, each self-contained with its own `index.html` |
 | `audioBooks/` | Narration: `.mp3` (played), `.m4b` (download) and `.vtt` (captions) |
 
 ## Adding an audiobook part

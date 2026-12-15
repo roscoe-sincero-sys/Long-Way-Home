@@ -52,7 +52,7 @@ window.LWH_GAMES = [
   {
     id: "blackwater",
     title: "Blackwater",
-    href: "Blackwater/index.html",
+    href: "games/Blackwater/index.html",
     chapter: "10",
     place: "Clarence Strait, Southeast Alaska",
     genre: "Flight",
@@ -65,7 +65,7 @@ window.LWH_GAMES = [
   {
     id: "corkboard",
     title: "The Corkboard",
-    href: "The_Corkboard/index.html",
+    href: "games/The_Corkboard/index.html",
     chapter: "13",
     place: "Anchorage, AK / Rapid City, SD",
     genre: "Investigation",
@@ -78,7 +78,7 @@ window.LWH_GAMES = [
   {
     id: "swimmer",
     title: "The Swimmer",
-    href: "The_Swimmer/index.html",
+    href: "games/The_Swimmer/index.html",
     chapter: "14",
     place: "Florida Straits",
     genre: "Arcade",
@@ -91,7 +91,7 @@ window.LWH_GAMES = [
   {
     id: "rack",
     title: "Rack by Rack",
-    href: "Rack_by_Rack/index.html",
+    href: "games/Rack_by_Rack/index.html",
     chapter: "18",
     place: "Rapid City, South Dakota",
     genre: "Typing",
@@ -104,7 +104,7 @@ window.LWH_GAMES = [
   {
     id: "four-hundred-and-two",
     title: "Four Hundred and Two",
-    href: "Four_Hundred_and_Two/index.html",
+    href: "games/Four_Hundred_and_Two/index.html",
     chapter: "19",
     place: "Halcyon Key, Florida Straits",
     genre: "Narrative",
@@ -117,7 +117,7 @@ window.LWH_GAMES = [
   {
     id: "halcyon-siege",
     title: "Halcyon Siege",
-    href: "Halcyon_Siege/index.html",
+    href: "games/Halcyon_Siege/index.html",
     chapter: null,
     place: "Decagon's ten divisions",
     genre: "Puzzle",
@@ -130,7 +130,7 @@ window.LWH_GAMES = [
   {
     id: "last-stand",
     title: "Last Stand",
-    href: "Last_Stand/index.html",
+    href: "games/Last_Stand/index.html",
     chapter: null,
     place: "Wrangell Island to the seawall",
     genre: "Fighting",
@@ -143,7 +143,7 @@ window.LWH_GAMES = [
   {
     id: "legacy",
     title: "Legacy",
-    href: "Legacy/index.html",
+    href: "games/Legacy/index.html",
     chapter: null,
     place: "Across the federation, 2009 to 2058",
     genre: "Board game",
